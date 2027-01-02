@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Timed Quiz tests</title>
+</head>
+<body>
+  <h1>Timed Quiz tests</h1>
+  <h2 id="summary">Running...</h2>
+  <ol id="results"></ol>
+
+  <!-- quiz.js needs these parts of the page. They are hidden here. -->
+  <div style="display: none">
+    <section id="start-screen"><p id="start-best"></p><button id="start-button"></button></section>
+    <section id="question-screen" hidden>
+      <span id="progress"></span><b id="time"></b>
+      <h2 id="question-text"></h2><div id="options"></div>
+      <p id="feedback"></p><button id="next-button" disabled></button>
+    </section>
+    <section id="result-screen" hidden>
+      <h2 id="result-score"></h2><p id="result-best"></p>
+      <button id="again-button"></button><ol id="review"></ol>
+    </section>
+    <p id="warning"></p>
+  </div>
+  <script src="questions.js"></script>
+  <script src="quiz.js"></script>
+  <script src="tests.js"></script>
+</body>
+</html>
