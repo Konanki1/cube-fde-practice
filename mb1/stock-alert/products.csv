@@ -1,0 +1,8 @@
+sku,name,on_hand,daily_units,lead_time_days
+MUG-01,Blue mug,100,5,14
+PEN-02,Gel pen,105,5,14
+BAG-03,Canvas bag,300,2.5,10
+CAP-04,Red cap,0,3,7
+TOY-05,Wooden toy,40,0,20
+LAMP-06,Desk lamp,-5,2,10
+BOOK-07,Notebook,80,,5
